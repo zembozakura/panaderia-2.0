@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: panaderia-backend
+    env: node
+    rootDir: backend
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: PORT
+        value: "4000"
+      - key: JWT_SECRET
+        generateValue: true

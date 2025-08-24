@@ -1,0 +1,11 @@
+[build]
+base = "frontend"
+publish = "frontend/dist"
+command = "npm ci && npm run build"
+
+# Proxy en producción si usas VITE_API_BASE=/api
+[[redirects]]
+from = "/api/*"
+to = "https://TU_BACKEND_RENDER.onrender.com/:splat"
+status = 200
+force = true
